@@ -1,0 +1,115 @@
+{
+  "status": "ok",
+  "predicted_fault": "init_sensor",
+  "observations": {
+    "status": "ok",
+    "alarm_code": "MPA_A_701124",
+    "alarm_time": 92.806,
+    "states_at_alarm": {
+      "MPA_A_701124": "True",
+      "MPA_InitPos": "False",
+      "MPA_WorkPos": "False",
+      "MPA_toInitPos": "True",
+      "MPA_toWorkPos": "False",
+      "MPC_Closed": "True",
+      "MPC_close": "True",
+      "MPC_isOpen": "False",
+      "MPC_open": "False",
+      "MP_Inactive": "True"
+    },
+    "command_time": 71.017,
+    "movement_command": "MPA_toInitPos",
+    "states_before_command": {
+      "MPA_A_701124": "False",
+      "MPA_InitPos": "False",
+      "MPA_WorkPos": "True",
+      "MPA_toInitPos": "False",
+      "MPA_toWorkPos": "True",
+      "MPC_Closed": "False",
+      "MPC_close": "False",
+      "MPC_isOpen": "True",
+      "MPC_open": "True",
+      "MP_Inactive": "False"
+    },
+    "event_timeline": [
+      {
+        "time_s": 71.017,
+        "node": "MPA_toInitPos",
+        "value": "True",
+        "id": "E01"
+      },
+      {
+        "time_s": 71.048,
+        "node": "MP_Inactive",
+        "value": "True",
+        "id": "E02"
+      },
+      {
+        "time_s": 71.082,
+        "node": "MPA_toWorkPos",
+        "value": "False",
+        "id": "E03"
+      },
+      {
+        "time_s": 71.191,
+        "node": "MPA_WorkPos",
+        "value": "False",
+        "id": "E04"
+      },
+      {
+        "time_s": 72.016,
+        "node": "MPA_InitPos",
+        "value": "True",
+        "id": "E05"
+      },
+      {
+        "time_s": 72.016,
+        "node": "MPC_close",
+        "value": "True",
+        "id": "E06"
+      },
+      {
+        "time_s": 72.037,
+        "node": "MPC_isOpen",
+        "value": "False",
+        "id": "E07"
+      },
+      {
+        "time_s": 72.263,
+        "node": "MPC_open",
+        "value": "False",
+        "id": "E08"
+      },
+      {
+        "time_s": 72.743,
+        "node": "MPC_Closed",
+        "value": "True",
+        "id": "E09"
+      },
+      {
+        "time_s": 89.571,
+        "node": "MPA_InitPos",
+        "value": "False",
+        "id": "E10"
+      },
+      {
+        "time_s": 92.806,
+        "node": "MPA_A_701124",
+        "value": "True",
+        "id": "E11"
+      }
+    ],
+    "movement_timing": {
+      "source_signal": "MPA_WorkPos",
+      "target_signal": "MPA_InitPos",
+      "source_state_at_alarm": "False",
+      "target_state_at_alarm": "False",
+      "command_to_alarm_s": 21.789,
+      "command_to_source_off_s": 0.174,
+      "command_to_target_on_s": 0.999,
+      "command_to_target_loss_s": 18.554,
+      "target_on_to_loss_s": 17.555,
+      "target_loss_to_alarm_s": 3.235
+    }
+  }
+}

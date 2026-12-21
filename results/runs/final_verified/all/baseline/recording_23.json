@@ -1,0 +1,97 @@
+{
+  "status": "ok",
+  "predicted_fault": "init_sensor",
+  "observations": {
+    "status": "ok",
+    "alarm_code": "MPA_A_701125",
+    "alarm_time": 101.375,
+    "states_at_alarm": {
+      "MPA_A_701125": "True",
+      "MPA_InitPos": "True",
+      "MPA_WorkPos": "True",
+      "MPA_toInitPos": "False",
+      "MPA_toWorkPos": "True",
+      "MPC_Closed": "False",
+      "MPC_close": "False",
+      "MPC_isOpen": "True",
+      "MPC_open": "True",
+      "MP_Inactive": "True"
+    },
+    "command_time": 100.282,
+    "movement_command": "MPA_toWorkPos",
+    "states_before_command": {
+      "MPA_A_701125": "False",
+      "MPA_InitPos": "True",
+      "MPA_WorkPos": "False",
+      "MPA_toInitPos": "False",
+      "MPA_toWorkPos": "False",
+      "MPC_Closed": "False",
+      "MPC_close": "False",
+      "MPC_isOpen": "True",
+      "MPC_open": "True",
+      "MP_Inactive": "True"
+    },
+    "event_timeline": [
+      {
+        "time_s": 99.64,
+        "node": "MPC_close",
+        "value": "False",
+        "id": "E01"
+      },
+      {
+        "time_s": 99.76,
+        "node": "MPC_Closed",
+        "value": "False",
+        "id": "E02"
+      },
+      {
+        "time_s": 99.838,
+        "node": "MPC_open",
+        "value": "True",
+        "id": "E03"
+      },
+      {
+        "time_s": 100.196,
+        "node": "MPC_isOpen",
+        "value": "True",
+        "id": "E04"
+      },
+      {
+        "time_s": 100.216,
+        "node": "MPA_toInitPos",
+        "value": "False",
+        "id": "E05"
+      },
+      {
+        "time_s": 100.282,
+        "node": "MPA_toWorkPos",
+        "value": "True",
+        "id": "E06"
+      },
+      {
+        "time_s": 101.221,
+        "node": "MPA_WorkPos",
+        "value": "True",
+        "id": "E07"
+      },
+      {
+        "time_s": 101.375,
+        "node": "MPA_A_701125",
+        "value": "True",
+        "id": "E08"
+      }
+    ],
+    "movement_timing": {
+      "source_signal": "MPA_InitPos",
+      "target_signal": "MPA_WorkPos",
+      "source_state_at_alarm": "True",
+      "target_state_at_alarm": "True",
+      "command_to_alarm_s": 1.093,
+      "command_to_source_off_s": null,
+      "command_to_target_on_s": 0.939,
+      "command_to_target_loss_s": null,
+      "target_on_to_loss_s": null,
+      "target_loss_to_alarm_s": null
+    }
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "status": "ok",
+  "predicted_fault": "stuck",
+  "tool_trace": [
+    "analyze_log",
+    "get_technical_knowledge"
+  ],
+  "rule_based_result": null,
+  "diagnosis": {
+    "explanation": "The probe alarm MPA_A_701124 was triggered because the axis failed to reach the initial position (MPA_InitPos=False) despite being commanded to do so (MPA_toInitPos=True). The source signal (MPA_WorkPos) was True at the time of the alarm, indicating the probe was in the working position. According to the diagnostic reference table, when the source signal is True and the target signal (MPA_InitPos) is False, the predicted fault is 'stuck'. This indicates the probe axis is likely stuck in the working position and unable to move to the initial position.",
+    "evidence": [
+      "E03",
+      "E04"
+    ],
+    "recommended_checks": [
+      "Verify physical obstruction in the probe axis path",
+      "Check for mechanical binding or jamming in the axis movement",
+      "Inspect the probe axis for proper alignment and movement"
+    ],
+    "uncertainty": "The diagnosis is based on signal states and timing. While the signal data indicates a stuck state, the physical root cause (e.g., mechanical failure, software glitch, or sensor misalignment) cannot be confirmed without direct inspection.",
+    "predicted_fault": "stuck"
+  },
+  "raw_response": "{\n  \"explanation\": \"The probe alarm MPA_A_701124 was triggered because the axis failed to reach the initial position (MPA_InitPos=False) despite being commanded to do so (MPA_toInitPos=True). The source signal (MPA_WorkPos) was True at the time of the alarm, indicating the probe was in the working position. According to the diagnostic reference table, when the source signal is True and the target signal (MPA_InitPos) is False, the predicted fault is 'stuck'. This indicates the probe axis is likely stuck in the working position and unable to move to the initial position.\",\n  \"evidence\": [\n    \"E03\",\n    \"E04\"\n  ],\n  \"recommended_checks\": [\n    \"Verify physical obstruction in the probe axis path\",\n    \"Check for mechanical binding or jamming in the axis movement\",\n    \"Inspect the probe axis for proper alignment and movement\"\n  ],\n  \"uncertainty\": \"The diagnosis is based on signal states and timing. While the signal data indicates a stuck state, the physical root cause (e.g., mechanical failure, software glitch, or sensor misalignment) cannot be confirmed without direct inspection.\",\n  \"predicted_fault\": \"stuck\"\n}",
+  "observations": {
+    "status": "ok",
+    "alarm_code": "MPA_A_701124",
+    "alarm_time": 124.481,
+    "states_at_alarm": {
+      "MPA_A_701124": "True",
+      "MPA_InitPos": "False",
+      "MPA_WorkPos": "True",
+      "MPA_toInitPos": "True",
+      "MPA_toWorkPos": "False",
+      "MPC_Closed": "False",
+      "MPC_close": "False",
+      "MPC_isOpen": "True",
+      "MPC_open": "True",
+      "MP_Inactive": "True"
+    },
+    "command_time": 121.33,
+    "movement_command": "MPA_toInitPos",
+    "states_before_command": {
+      "MPA_A_701124": "False",
+      "MPA_InitPos": "False",
+      "MPA_WorkPos": "True",
+      "MPA_toInitPos": "False",
+      "MPA_toWorkPos": "False",
+      "MPC_Closed": "False",
+      "MPC_close": "False",
+      "MPC_isOpen": "True",
+      "MPC_open": "True",
+      "MP_Inactive": "True"
+    },
+    "event_timeline": [
+      {
+        "time_s": 121.156,
+        "node": "MP_Inactive",
+        "value": "True",
+        "id": "E01"
+      },
+      {
+        "time_s": 121.23,
+        "node": "MPA_toWorkPos",
+        "value": "False",
+        "id": "E02"
+      },
+      {
+        "time_s": 121.33,
+        "node": "MPA_toInitPos",
+        "value": "True",
+        "id": "E03"
+      },
+      {
+        "time_s": 124.481,
+        "node": "MPA_A_701124",
+        "value": "True",
+        "id": "E04"
+      }
+    ],
+    "movement_timing": {
+      "source_signal": "MPA_WorkPos",
+      "target_signal": "MPA_InitPos",
+      "source_state_at_alarm": "True",
+      "target_state_at_alarm": "False",
+      "command_to_alarm_s": 3.151,
+      "command_to_source_off_s": null,
+      "command_to_target_on_s": null,
+      "command_to_target_loss_s": null,
+      "target_on_to_loss_s": null,
+      "target_loss_to_alarm_s": null
+    }
+  }
+}

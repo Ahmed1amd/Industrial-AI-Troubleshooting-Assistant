@@ -1,0 +1,6 @@
+run,mode,prompt,recordings,correct,accuracy_pct
+final_full,llm,abbreviated,34,8,23.5294
+final_six,agent,abbreviated,6,2,33.3333
+original_prompt_six,agent,restored,6,5,83.3333
+final_verified,llm,restored,34,30,88.2353
+final_verified,agent,restored,34,27,79.4118

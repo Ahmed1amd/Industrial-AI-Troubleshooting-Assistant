@@ -1,0 +1,111 @@
+{
+  "status": "ok",
+  "predicted_fault": "stuck",
+  "tool_trace": [
+    "analyze_log",
+    "get_technical_knowledge"
+  ],
+  "rule_based_result": null,
+  "diagnosis": {
+    "explanation": "The probe alarm MPA_A_701124 was triggered because the axis failed to reach the working position (MPA_WorkPos = False) after being commanded to move there (MPA_toWorkPos = True). The source signal (MPA_InitPos) was True at the time of the alarm, and the target signal (MPA_WorkPos) was False. According to the diagnostic reference table, this matches the condition 'MPA_InitPos: True, MPA_WorkPos: False', which predicts a 'stuck' fault.",
+    "evidence": [
+      "E06",
+      "E07"
+    ],
+    "recommended_checks": [
+      "Verify mechanical obstruction in the probe axis path",
+      "Check for jamming or physical blockage in the working position",
+      "Inspect the axis movement for any signs of stalling or resistance"
+    ],
+    "uncertainty": "The diagnosis is based on signal timing and state transitions. While the signal data indicates a failure to reach the working position, the root cause could be mechanical, electrical, or software-related. Without physical inspection or additional sensor data, the exact nature of the obstruction cannot be confirmed.",
+    "predicted_fault": "stuck"
+  },
+  "raw_response": "{\n  \"explanation\": \"The probe alarm MPA_A_701124 was triggered because the axis failed to reach the working position (MPA_WorkPos = False) after being commanded to move there (MPA_toWorkPos = True). The source signal (MPA_InitPos) was True at the time of the alarm, and the target signal (MPA_WorkPos) was False. According to the diagnostic reference table, this matches the condition 'MPA_InitPos: True, MPA_WorkPos: False', which predicts a 'stuck' fault.\",\n  \"evidence\": [\n    \"E06\",\n    \"E07\"\n  ],\n  \"recommended_checks\": [\n    \"Verify mechanical obstruction in the probe axis path\",\n    \"Check for jamming or physical blockage in the working position\",\n    \"Inspect the axis movement for any signs of stalling or resistance\"\n  ],\n  \"uncertainty\": \"The diagnosis is based on signal timing and state transitions. While the signal data indicates a failure to reach the working position, the root cause could be mechanical, electrical, or software-related. Without physical inspection or additional sensor data, the exact nature of the obstruction cannot be confirmed.\",\n  \"predicted_fault\": \"stuck\"\n}",
+  "observations": {
+    "status": "ok",
+    "alarm_code": "MPA_A_701124",
+    "alarm_time": 100.115,
+    "states_at_alarm": {
+      "MPA_A_701124": "True",
+      "MPA_InitPos": "True",
+      "MPA_WorkPos": "False",
+      "MPA_toInitPos": "False",
+      "MPA_toWorkPos": "True",
+      "MPC_Closed": "False",
+      "MPC_close": "False",
+      "MPC_isOpen": "True",
+      "MPC_open": "True",
+      "MP_Inactive": "True"
+    },
+    "command_time": 96.936,
+    "movement_command": "MPA_toWorkPos",
+    "states_before_command": {
+      "MPA_A_701124": "False",
+      "MPA_InitPos": "True",
+      "MPA_WorkPos": "False",
+      "MPA_toInitPos": "False",
+      "MPA_toWorkPos": "False",
+      "MPC_Closed": "False",
+      "MPC_close": "False",
+      "MPC_isOpen": "True",
+      "MPC_open": "True",
+      "MP_Inactive": "True"
+    },
+    "event_timeline": [
+      {
+        "time_s": 96.394,
+        "node": "MPC_open",
+        "value": "True",
+        "id": "E01"
+      },
+      {
+        "time_s": 96.406,
+        "node": "MPC_Closed",
+        "value": "False",
+        "id": "E02"
+      },
+      {
+        "time_s": 96.492,
+        "node": "MPC_close",
+        "value": "False",
+        "id": "E03"
+      },
+      {
+        "time_s": 96.904,
+        "node": "MPA_toInitPos",
+        "value": "False",
+        "id": "E04"
+      },
+      {
+        "time_s": 96.904,
+        "node": "MPC_isOpen",
+        "value": "True",
+        "id": "E05"
+      },
+      {
+        "time_s": 96.936,
+        "node": "MPA_toWorkPos",
+        "value": "True",
+        "id": "E06"
+      },
+      {
+        "time_s": 100.115,
+        "node": "MPA_A_701124",
+        "value": "True",
+        "id": "E07"
+      }
+    ],
+    "movement_timing": {
+      "source_signal": "MPA_InitPos",
+      "target_signal": "MPA_WorkPos",
+      "source_state_at_alarm": "True",
+      "target_state_at_alarm": "False",
+      "command_to_alarm_s": 3.179,
+      "command_to_source_off_s": null,
+      "command_to_target_on_s": null,
+      "command_to_target_loss_s": null,
+      "target_on_to_loss_s": null,
+      "target_loss_to_alarm_s": null
+    }
+  }
+}

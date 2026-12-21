@@ -1,0 +1,5 @@
+mode,recordings,correct,accuracy_pct,valid_rate_pct,mean_seconds,tools_complete_count
+baseline,34,34,100.0,100.0,0.006552941176470588,
+llm,34,30,88.2353,100.0,57.91765588235294,
+agent,34,27,79.4118,100.0,77.33776764705881,34
+hybrid,34,34,100.0,100.0,87.18635294117648,34

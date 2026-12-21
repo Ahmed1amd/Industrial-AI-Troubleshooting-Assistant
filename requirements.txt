@@ -1,0 +1,6 @@
+# Alternative pip environment; use uv.lock for reproducible resolution.
+matplotlib>=3.10.9
+networkx>=3.4.2
+openai>=3.63.0
+pandas>=2.3.3
+ipykernel>=7.3.0

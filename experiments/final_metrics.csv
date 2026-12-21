@@ -1,0 +1,5 @@
+split,system,recordings,correct,accuracy_pct,valid_json_count,valid_response_count,response_validity_pct,valid_and_correct_count,valid_and_correct_pct,mean_inference_seconds
+development,baseline,17,16,94.12,,,,,,
+development,llm,17,6,35.29,17.0,11.0,64.71,1.0,5.88,105.32
+test,baseline,17,9,52.94,,,,,,
+test,llm,17,6,35.29,17.0,8.0,47.06,3.0,17.65,119.47

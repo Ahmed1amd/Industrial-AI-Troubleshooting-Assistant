@@ -1,0 +1,115 @@
+{
+  "status": "ok",
+  "predicted_fault": "stuck",
+  "tool_trace": [
+    "analyze_log",
+    "get_technical_knowledge",
+    "evaluate_fault_patterns"
+  ],
+  "rule_based_result": {
+    "predicted_fault": "stuck"
+  },
+  "diagnosis": {
+    "explanation": "The probe axis was commanded to move to the working position (MPA_toWorkPos=True) at 100.2 seconds, but failed to reach the working position (MPA_WorkPos=False) by the time of the alarm at 103.456 seconds. The alarm MPA_A_701124 indicates a failure to reach the end position in time. According to the technical knowledge, when the axis is commanded to move to the working position (MPA_toWorkPos=True) but does not reach the working position (MPA_WorkPos=False), the alarm is triggered. The cover was open (MPC_isOpen=True) at the time of command, which is a prerequisite for allowing movement to the working position. The axis remained in the initial position (MPA_InitPos=True) throughout, and no movement to the working position occurred. The fault pattern analysis predicts a 'stuck' condition, indicating that the mechanical axis may be physically stuck or obstructed during movement. This is consistent with the observed failure to transition from initial to working position despite command.",
+    "evidence": [
+      "E04",
+      "E07"
+    ],
+    "recommended_checks": [
+      "Verify mechanical obstruction in the probe axis path",
+      "Inspect for jamming or physical blockage in the axis movement",
+      "Check sensor readings for MPA_WorkPos and MPA_InitPos for consistency",
+      "Confirm that the axis motor and drive system are functioning properly"
+    ],
+    "uncertainty": "The diagnosis is based on signal patterns and rule-based fault prediction. A physical obstruction is suspected, but no direct sensor or mechanical data is available to confirm the root cause.",
+    "predicted_fault": "stuck"
+  },
+  "raw_response": "{\n  \"explanation\": \"The probe axis was commanded to move to the working position (MPA_toWorkPos=True) at 100.2 seconds, but failed to reach the working position (MPA_WorkPos=False) by the time of the alarm at 103.456 seconds. The alarm MPA_A_701124 indicates a failure to reach the end position in time. According to the technical knowledge, when the axis is commanded to move to the working position (MPA_toWorkPos=True) but does not reach the working position (MPA_WorkPos=False), the alarm is triggered. The cover was open (MPC_isOpen=True) at the time of command, which is a prerequisite for allowing movement to the working position. The axis remained in the initial position (MPA_InitPos=True) throughout, and no movement to the working position occurred. The fault pattern analysis predicts a 'stuck' condition, indicating that the mechanical axis may be physically stuck or obstructed during movement. This is consistent with the observed failure to transition from initial to working position despite command.\",\n  \"evidence\": [\n    \"E04\",\n    \"E07\"\n  ],\n  \"recommended_checks\": [\n    \"Verify mechanical obstruction in the probe axis path\",\n    \"Inspect for jamming or physical blockage in the axis movement\",\n    \"Check sensor readings for MPA_WorkPos and MPA_InitPos for consistency\",\n    \"Confirm that the axis motor and drive system are functioning properly\"\n  ],\n  \"uncertainty\": \"The diagnosis is based on signal patterns and rule-based fault prediction. A physical obstruction is suspected, but no direct sensor or mechanical data is available to confirm the root cause.\",\n  \"predicted_fault\": \"stuck\"\n}",
+  "observations": {
+    "status": "ok",
+    "alarm_code": "MPA_A_701124",
+    "alarm_time": 103.456,
+    "states_at_alarm": {
+      "MPA_A_701124": "True",
+      "MPA_InitPos": "True",
+      "MPA_WorkPos": "False",
+      "MPA_toInitPos": "False",
+      "MPA_toWorkPos": "True",
+      "MPC_Closed": "False",
+      "MPC_close": "False",
+      "MPC_isOpen": "True",
+      "MPC_open": "True",
+      "MP_Inactive": "True"
+    },
+    "command_time": 100.2,
+    "movement_command": "MPA_toWorkPos",
+    "states_before_command": {
+      "MPA_A_701124": "False",
+      "MPA_InitPos": "True",
+      "MPA_WorkPos": "False",
+      "MPA_toInitPos": "True",
+      "MPA_toWorkPos": "False",
+      "MPC_Closed": "False",
+      "MPC_close": "False",
+      "MPC_isOpen": "False",
+      "MPC_open": "True",
+      "MP_Inactive": "True"
+    },
+    "event_timeline": [
+      {
+        "time_s": 99.667,
+        "node": "MPC_open",
+        "value": "True",
+        "id": "E01"
+      },
+      {
+        "time_s": 99.841,
+        "node": "MPC_close",
+        "value": "False",
+        "id": "E02"
+      },
+      {
+        "time_s": 99.971,
+        "node": "MPC_Closed",
+        "value": "False",
+        "id": "E03"
+      },
+      {
+        "time_s": 100.2,
+        "node": "MPA_toWorkPos",
+        "value": "True",
+        "id": "E04"
+      },
+      {
+        "time_s": 100.396,
+        "node": "MPA_toInitPos",
+        "value": "False",
+        "id": "E05"
+      },
+      {
+        "time_s": 100.45,
+        "node": "MPC_isOpen",
+        "value": "True",
+        "id": "E06"
+      },
+      {
+        "time_s": 103.456,
+        "node": "MPA_A_701124",
+        "value": "True",
+        "id": "E07"
+      }
+    ],
+    "movement_timing": {
+      "source_signal": "MPA_InitPos",
+      "target_signal": "MPA_WorkPos",
+      "source_state_at_alarm": "True",
+      "target_state_at_alarm": "False",
+      "command_to_alarm_s": 3.256,
+      "command_to_source_off_s": null,
+      "command_to_target_on_s": null,
+      "command_to_target_loss_s": null,
+      "target_on_to_loss_s": null,
+      "target_loss_to_alarm_s": null
+    }
+  }
+}

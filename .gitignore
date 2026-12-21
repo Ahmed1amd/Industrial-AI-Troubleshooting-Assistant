@@ -1,0 +1,59 @@
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# VS Code
+.vscode/
+
+# Mac OS
+.DS_Store
+
+# Keep held-out test labels local
+data/test_labels.csv
+data/ground_truth.csv
+
+# Keep per-record held-out ground truth local
+data/baseline_test_results.csv
+
+# New evaluation reports: keep per-record labels and local runs private
+experiments/revised/**/scored_local.csv
+
+
+# Local packaging and scored tables
+*.zip
+**/scored_local.csv
+
+# Full public data and row-level scores stay local, as in the submitted project.
+/data/dataset/
+/data/normal_samples/
+/results/baseline_*.csv
+/results/baseline_console.txt
+/results/runs/**/scored_local.csv
+/results/observed/user_*.txt
+
+# Personal preparation and local archives
+/AI_Backup/
+/Evaluation_Backup/
+/presentation/
+/docs/Learning_Guide.md
+/SUBMISSION_CHECKLIST.md
+/ai_backup.py
+/ai_old_prompt.py
+/ai_restored_prompts.py
+
+# Keep new local evaluation runs out of the portfolio; retain the final evidence.
+/results/runs/*
+!/results/runs/final_verified/

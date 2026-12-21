@@ -1,0 +1,18 @@
+[project]
+name = "industrial-ai-troubleshooting-assistant"
+version = "0.1.0"
+description = "Offline industrial fault investigation using engineering rules, expert graph context and a local LLM"
+readme = "README.md"
+requires-python = ">=3.10"
+# Add your project dependencies with: uv add <package-name>
+dependencies = [
+    "matplotlib>=3.10.9",
+    "networkx>=3.4.2",
+    "openai>=3.63.0",
+    "pandas>=2.3.3",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.3.0",
+]

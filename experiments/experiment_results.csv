@@ -1,0 +1,6 @@
+experiment,model,recording,temperature,prediction,actual_fault,correct
+llm_v1,qwen3-4b-2507,exp1_run1,0,stuck,work_sensor,False
+llm_v2,qwen3-4b-2507,exp1_run1,0,stuck,work_sensor,False
+llm_v3,qwen3-4b-2507,exp1_run1,0,stuck,work_sensor,False
+llm_v4,qwen3-4b-2507,exp1_run1,0,stuck,work_sensor,False
+llm_v5,qwen3-4b-2507,exp1_run1,0,stuck,work_sensor,False

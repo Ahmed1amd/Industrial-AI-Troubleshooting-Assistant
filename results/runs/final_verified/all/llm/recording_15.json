@@ -1,0 +1,97 @@
+{
+  "status": "ok",
+  "predicted_fault": "init_sensor",
+  "tool_trace": [],
+  "rule_based_result": null,
+  "diagnosis": {
+    "explanation": "The alarm MPA_A_701125 is triggered when both end position sensors (MPA_WorkPos and MPA_InitPos) are True. From the movement_timing data, at the time of the alarm (119.12 s), both MPA_WorkPos and MPA_InitPos are True. The diagnostic reference table shows that when source_state_at_alarm is True and target_state_at_alarm is True for the target signal MPA_InitPos, the predicted fault is 'init_sensor'. This indicates a potential issue with the initial position sensor.",
+    "evidence": [
+      "E04",
+      "E05"
+    ],
+    "recommended_checks": [
+      "Verify physical position of the measuring probe axis using manual inspection",
+      "Check the MPA_InitPos sensor wiring and connections",
+      "Inspect the MPA_InitPos sensor for mechanical obstruction or damage",
+      "Test the MPA_InitPos sensor output with a multimeter in both active and inactive states"
+    ],
+    "uncertainty": "The fault may be due to a sensor issue, but the physical state of the probe axis at the time of alarm (both positions active) suggests the probe is in a position that should not be possible under normal operation. Without direct physical access, it is uncertain whether the probe is truly in both positions simultaneously or if there is a software or logic error causing the state to be reported incorrectly.",
+    "predicted_fault": "init_sensor"
+  },
+  "raw_response": "{\n  \"explanation\": \"The alarm MPA_A_701125 is triggered when both end position sensors (MPA_WorkPos and MPA_InitPos) are True. From the movement_timing data, at the time of the alarm (119.12 s), both MPA_WorkPos and MPA_InitPos are True. The diagnostic reference table shows that when source_state_at_alarm is True and target_state_at_alarm is True for the target signal MPA_InitPos, the predicted fault is 'init_sensor'. This indicates a potential issue with the initial position sensor.\",\n  \"evidence\": [\n    \"E04\",\n    \"E05\"\n  ],\n  \"recommended_checks\": [\n    \"Verify physical position of the measuring probe axis using manual inspection\",\n    \"Check the MPA_InitPos sensor wiring and connections\",\n    \"Inspect the MPA_InitPos sensor for mechanical obstruction or damage\",\n    \"Test the MPA_InitPos sensor output with a multimeter in both active and inactive states\"\n  ],\n  \"uncertainty\": \"The fault may be due to a sensor issue, but the physical state of the probe axis at the time of alarm (both positions active) suggests the probe is in a position that should not be possible under normal operation. Without direct physical access, it is uncertain whether the probe is truly in both positions simultaneously or if there is a software or logic error causing the state to be reported incorrectly.\",\n  \"predicted_fault\": \"init_sensor\"\n}",
+  "observations": {
+    "status": "ok",
+    "alarm_code": "MPA_A_701125",
+    "alarm_time": 119.12,
+    "states_at_alarm": {
+      "MPA_A_701125": "True",
+      "MPA_InitPos": "True",
+      "MPA_WorkPos": "True",
+      "MPA_toInitPos": "True",
+      "MPA_toWorkPos": "False",
+      "MPC_Closed": "False",
+      "MPC_close": "False",
+      "MPC_isOpen": "True",
+      "MPC_open": "True",
+      "MP_Inactive": "True"
+    },
+    "command_time": 117.83,
+    "movement_command": "MPA_toInitPos",
+    "states_before_command": {
+      "MPA_A_701125": "False",
+      "MPA_InitPos": "False",
+      "MPA_WorkPos": "True",
+      "MPA_toInitPos": "False",
+      "MPA_toWorkPos": "True",
+      "MPC_Closed": "False",
+      "MPC_close": "False",
+      "MPC_isOpen": "True",
+      "MPC_open": "True",
+      "MP_Inactive": "False"
+    },
+    "event_timeline": [
+      {
+        "time_s": 117.83,
+        "node": "MPA_toInitPos",
+        "value": "True",
+        "id": "E01"
+      },
+      {
+        "time_s": 117.842,
+        "node": "MP_Inactive",
+        "value": "True",
+        "id": "E02"
+      },
+      {
+        "time_s": 117.898,
+        "node": "MPA_toWorkPos",
+        "value": "False",
+        "id": "E03"
+      },
+      {
+        "time_s": 118.867,
+        "node": "MPA_InitPos",
+        "value": "True",
+        "id": "E04"
+      },
+      {
+        "time_s": 119.12,
+        "node": "MPA_A_701125",
+        "value": "True",
+        "id": "E05"
+      }
+    ],
+    "movement_timing": {
+      "source_signal": "MPA_WorkPos",
+      "target_signal": "MPA_InitPos",
+      "source_state_at_alarm": "True",
+      "target_state_at_alarm": "True",
+      "command_to_alarm_s": 1.29,
+      "command_to_source_off_s": null,
+      "command_to_target_on_s": 1.037,
+      "command_to_target_loss_s": null,
+      "target_on_to_loss_s": null,
+      "target_loss_to_alarm_s": null
+    }
+  }
+}

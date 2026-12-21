@@ -1,0 +1,91 @@
+{
+  "status": "ok",
+  "predicted_fault": "stuck",
+  "tool_trace": [],
+  "rule_based_result": null,
+  "diagnosis": {
+    "explanation": "The alarm MPA_A_701124 was triggered when the axis was commanded to move to initial position (MPA_toInitPos=True) but failed to reach it in time, as indicated by MPA_InitPos remaining False at alarm time. The target signal is MPA_InitPos, source state at alarm is True, and target state at alarm is False. This matches the row in the diagnostic reference table: MPA_InitPos | True | False | stuck. Therefore, the predicted fault is 'stuck'.",
+    "evidence": [
+      "E02",
+      "E04"
+    ],
+    "recommended_checks": [
+      "Verify physical position of the measuring probe axis using manual inspection",
+      "Check for mechanical obstruction in the axis movement path",
+      "Inspect for jamming or binding in the axis mechanism",
+      "Confirm that the end position sensors are functioning correctly"
+    ],
+    "uncertainty": "The diagnosis is based on signal states and timing; physical root cause may involve mechanical, electrical, or sensor faults. Without direct mechanical inspection or sensor validation, the exact nature of the obstruction cannot be confirmed.",
+    "predicted_fault": "stuck"
+  },
+  "raw_response": "{\n  \"explanation\": \"The alarm MPA_A_701124 was triggered when the axis was commanded to move to initial position (MPA_toInitPos=True) but failed to reach it in time, as indicated by MPA_InitPos remaining False at alarm time. The target signal is MPA_InitPos, source state at alarm is True, and target state at alarm is False. This matches the row in the diagnostic reference table: MPA_InitPos | True | False | stuck. Therefore, the predicted fault is 'stuck'.\",\n  \"evidence\": [\n    \"E02\",\n    \"E04\"\n  ],\n  \"recommended_checks\": [\n    \"Verify physical position of the measuring probe axis using manual inspection\",\n    \"Check for mechanical obstruction in the axis movement path\",\n    \"Inspect for jamming or binding in the axis mechanism\",\n    \"Confirm that the end position sensors are functioning correctly\"\n  ],\n  \"uncertainty\": \"The diagnosis is based on signal states and timing; physical root cause may involve mechanical, electrical, or sensor faults. Without direct mechanical inspection or sensor validation, the exact nature of the obstruction cannot be confirmed.\",\n  \"predicted_fault\": \"stuck\"\n}",
+  "observations": {
+    "status": "ok",
+    "alarm_code": "MPA_A_701124",
+    "alarm_time": 126.851,
+    "states_at_alarm": {
+      "MPA_A_701124": "True",
+      "MPA_InitPos": "False",
+      "MPA_WorkPos": "True",
+      "MPA_toInitPos": "True",
+      "MPA_toWorkPos": "False",
+      "MPC_Closed": "False",
+      "MPC_close": "False",
+      "MPC_isOpen": "True",
+      "MPC_open": "True",
+      "MP_Inactive": "True"
+    },
+    "command_time": 123.668,
+    "movement_command": "MPA_toInitPos",
+    "states_before_command": {
+      "MPA_A_701124": "False",
+      "MPA_InitPos": "False",
+      "MPA_WorkPos": "True",
+      "MPA_toInitPos": "False",
+      "MPA_toWorkPos": "False",
+      "MPC_Closed": "False",
+      "MPC_close": "False",
+      "MPC_isOpen": "True",
+      "MPC_open": "True",
+      "MP_Inactive": "False"
+    },
+    "event_timeline": [
+      {
+        "time_s": 123.645,
+        "node": "MPA_toWorkPos",
+        "value": "False",
+        "id": "E01"
+      },
+      {
+        "time_s": 123.668,
+        "node": "MPA_toInitPos",
+        "value": "True",
+        "id": "E02"
+      },
+      {
+        "time_s": 123.69,
+        "node": "MP_Inactive",
+        "value": "True",
+        "id": "E03"
+      },
+      {
+        "time_s": 126.851,
+        "node": "MPA_A_701124",
+        "value": "True",
+        "id": "E04"
+      }
+    ],
+    "movement_timing": {
+      "source_signal": "MPA_WorkPos",
+      "target_signal": "MPA_InitPos",
+      "source_state_at_alarm": "True",
+      "target_state_at_alarm": "False",
+      "command_to_alarm_s": 3.183,
+      "command_to_source_off_s": null,
+      "command_to_target_on_s": null,
+      "command_to_target_loss_s": null,
+      "target_on_to_loss_s": null,
+      "target_loss_to_alarm_s": null
+    }
+  }
+}

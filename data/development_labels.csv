@@ -1,0 +1,18 @@
+experiment,file,diagnosis
+exp_1,exp_1\run_1\faultDataset_probe_exp1_run_1.csv,MPA_WorkPos Sensor is defective
+exp_1,exp_1\run_2\faultDataset_probe_exp1_run_2.csv,MPA_WorkPos Sensor is defective
+exp_1,exp_1\run_3\faultDataset_probe_exp1_run_3.csv,MPA_WorkPos Sensor is defective
+exp_1,exp_1\run_4\faultDataset_probe_exp1_run_4.csv,MPA_WorkPos Sensor is defective
+exp_1,exp_1\run_5\faultDataset_probe_exp1_run_5.csv,MPA_WorkPos Sensor is defective
+exp_1,exp_1\run_6\faultDataset_probe_exp1_run_6.csv,MPA_WorkPos Sensor is defective
+exp_5,exp_5\run_1\faultDataset_probe_exp5_run_1.csv,MPA_InitPos Sensor is defective
+exp_5,exp_5\run_2\faultDataset_probe_exp5_run_2.csv,MPA_InitPos Sensor is defective
+exp_5,exp_5\run_3\faultDataset_probe_exp5_run_3.csv,MPA_InitPos Sensor is defective
+exp_5,exp_5\run_4\faultDataset_probe_exp5_run_4.csv,MPA_InitPos Sensor is defective
+exp_5,exp_5\run_5\faultDataset_probe_exp5_run_5.csv,MPA_InitPos Sensor is defective
+exp_5,exp_5\run_6\faultDataset_probe_exp5_run_6.csv,MPA_InitPos Sensor is defective
+exp_7,exp_7\run_1\faultDataset_probe_exp7_run_1.csv,MPA is stuck = does not move besides being commanded to.
+exp_7,exp_7\run_2\faultDataset_probe_exp7_run_2.csv,MPA is stuck = does not move besides being commanded to.
+exp_7,exp_7\run_3\faultDataset_probe_exp7_run_3.csv,MPA is stuck = does not move besides being commanded to.
+exp_7,exp_7\run_4\faultDataset_probe_exp7_run_4.csv,MPA is stuck = does not move besides being commanded to.
+exp_7,exp_7\run_5\faultDataset_probe_exp7_run_5.csv,MPA is stuck = does not move besides being commanded to.

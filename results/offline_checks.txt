@@ -1,0 +1,8 @@
+PASS: sample evidence and baseline
+PASS: missing alarm, no model request
+PASS: conflicting commands
+PASS: missing sensor
+PASS: all eight rule rows
+PASS: valid JSON answer
+PASS: invented evidence rejected
+Offline checks finished. No actual LLM or API loop was tested.

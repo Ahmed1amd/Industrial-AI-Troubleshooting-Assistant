@@ -1,0 +1,8 @@
+{
+  "mode": "baseline",
+  "split": "all",
+  "model_requested": null,
+  "one_per_experiment": false,
+  "recordings_selected": 34,
+  "note": "Retrospective evaluation on known experiments."
+}

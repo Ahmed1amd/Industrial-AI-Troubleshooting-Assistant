@@ -1,0 +1,13 @@
+{
+  "mode": "baseline",
+  "split": "all",
+  "model_requested": null,
+  "one_per_experiment": false,
+  "recordings_selected": 34,
+  "note": "Retrospective evaluation on known experiments.",
+  "recordings": 34,
+  "correct": 34,
+  "accuracy": 1.0,
+  "valid_rate": 1.0,
+  "mean_seconds": 0.006552941176470588
+}
